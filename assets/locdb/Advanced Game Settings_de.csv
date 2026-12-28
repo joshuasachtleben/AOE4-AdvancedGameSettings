@@ -1,0 +1,397 @@
+﻿ID,SourceText,TranslatedText
+1,Advanced Game Settings,Erweiterte Spieleinstellungen
+2,"Continuing from suspended development, this mod extends Age of Empires 4 standard game mode with new options and truly gives you an ability to customize match settings.\n\nThis mod contains additional win conditions like Score, King of the Hill, Wonder Rush, and others. It provides new starting conditions like Nomad or Fortified, and it enables many new options including Treaty & Diplomacy, Age Restrictions, Handicaps, and more.\n\nHelp, feedback, bug reports, and contributions for this mod variant can be found at: \nhttps://github.com/joshuasachtleben/AOE4-AdvancedGameSettings","Diese Mod setzt die Arbeit an Advanced Game Settings fort und erweitert den Standardmodus von Age of Empires IV.\n\nSpiele um Punkte, werde König des Hügels oder gewinne das Wettrennen um ein Weltwunder. Starte als Nomade oder mit einer befestigten Siedlung. Lege eine Friedenszeit fest, schließe Bündnisse und passe Zeitalter und Handicaps an.\n\nHilfe, Feedback, Fehlermeldungen und Mitarbeit bei Sachtlebens Version unter\nhttps://github.com/joshuasachtleben/AOE4-AdvancedGameSettings"
+3,"Advanced Game Settings provides you with a variety of match options and win conditions to customize your game and play it how you want to.\n\nHelp, feedback, bug reports and contribution to mode can be done at:\nhttps://github.com/joshuasachtleben/AOE4-AdvancedGameSettings","Wähle die Spielregeln und Siegbedingungen für deine Partie mit Advanced Game Settings.\n\nHilfe, Feedback, Fehlermeldungen und Mitarbeit unter\nhttps://github.com/joshuasachtleben/AOE4-AdvancedGameSettings"
+4,Win Conditions,Siegbedingungen
+5,Annihilation,Vernichtung
+6,"Destroy all enemies. This option is required, unless you wish for player to be never eliminated even if he loses everything.","Vernichte alle Gegner. Ist diese Option deaktiviert, können Spieler selbst dann im Spiel bleiben, wenn sie alles verlieren."
+7,Elimination,Ausscheiden
+8,Prevail longer then all your enemies. Disabling this option will prevent match from being resolved if last opponent quits.,"Halte länger durch als alle Gegner. Ohne diese Option endet die Partie nicht, wenn der letzte Gegner das Spiel verlässt."
+9,Surrender,Aufgabe
+10,Do not surrender. Disabling this option will prevent match from being resolved if last opponent surrenders.,"Gib nicht auf. Ohne diese Option endet die Partie nicht, wenn der letzte Gegner aufgibt."
+11,Conquest,Eroberung
+12,Conquer all enemy objectives,Zerstöre alle gegnerischen Zielgebäude.
+13,Regicide,Königsmord
+14,Defeat all enemy Kings,Besiege alle gegnerischen Könige.
+15,Religious,Religiöser Sieg
+16,Control all the Sacred Sites,Kontrolliere alle heiligen Stätten.
+17,Wonder,Weltwunder
+18,Build and defend the Wonder,Errichte und verteidige ein Weltwunder.
+19,Score,Punktesieg
+20,Achieve highest score before timer ends,Führe bei Ablauf der Zeit nach Punkten.
+21,Game Conditions,Spielbedingungen
+22,Settlement,Siedlungsform
+23,Initial settlement,"Legt fest, wie deine Siedlung zu Beginn aussieht."
+24,Scattered,Verstreut
+25,Nomadic,Nomadisch
+26,Settled,Sesshaft
+27,Treaty,Friedenszeit
+28,Period of peace,So lange herrscht zu Spielbeginn Frieden.
+29,Disabled,Deaktiviert
+30,5 minutes,5 Minuten
+31,10 minutes,10 Minuten
+32,15 minutes,15 Minuten
+33,20 minutes,20 Minuten
+34,25 minutes,25 Minuten
+35,30 minutes,30 Minuten
+36,35 minutes,35 Minuten
+37,40 minutes,40 Minuten
+38,45 minutes,45 Minuten
+39,50 minutes,50 Minuten
+40,55 minutes,55 Minuten
+41,60 minutes,60 Minuten
+42,65 minutes,65 Minuten
+43,70 minutes,70 Minuten
+44,75 minutes,75 Minuten
+45,80 minutes,80 Minuten
+46,85 minutes,85 Minuten
+47,90 minutes,90 Minuten
+48,95 minutes,95 Minuten
+49,100 minutes,100 Minuten
+50,105 minutes,105 Minuten
+51,110 minutes,110 Minuten
+52,115 minutes,115 Minuten
+53,120 minutes,120 Minuten
+54,Team Victory,Teamsieg
+55,Enables for teams to win a game,"Legt fest, welche Teams gemeinsam gewinnen können."
+56,Free For All,Jeder gegen jeden
+57,Initial Teams,Ursprüngliche Teams
+58,Dynamic Teams,Dynamische Teams
+59,Team Solidarity,Teamzusammenhalt
+60,If any team member is defeated then that team will immediately lose the game. One for all. All for one.,"Sobald ein Teammitglied besiegt wird, verliert das gesamte Team. Einer für alle, alle für einen!"
+61,Win Settings,Siegoptionen
+62,Conquest Capital,Eroberung – Hauptstadt
+63,Conquest requires destruction of first town center to eliminate player,"Um einen Spieler zu besiegen, musst du sein erstes Dorfzentrum zerstören."
+64,Conquest Landmarks,Eroberung – Wahrzeichen
+65,Conquest requires destruction of all age up landmarks to eliminate player,"Zerstöre alle Wahrzeichen, die der Spieler für den Aufstieg ins nächste Zeitalter errichtet hat."
+66,Conquest Town Centers,Eroberung – Dorfzentren
+67,Conquest requires destruction of all additional town centers to eliminate player,"Um einen Spieler zu besiegen, musst du alle seine zusätzlichen Dorfzentren zerstören."
+68,Conquest Keeps,Eroberung – Burgen
+69,Conquest requires destruction of all keeps to eliminate player,"Um einen Spieler zu besiegen, musst du alle seine Burgen zerstören."
+70,Conquest Wonder,Eroberung – Weltwunder
+71,Conquest requires destruction of the wonder to eliminate player,"Um einen Spieler zu besiegen, musst du sein Weltwunder zerstören."
+72,Religious Timer,Dauer bis zum religiösen Sieg
+73,Time required to hold all sacred sites,So lange musst du alle heiligen Stätten halten.
+74,Instant,Sofort
+75,1 minute,1 Minute
+76,2 minutes,2 Minuten
+77,3 minutes,3 Minuten
+78,4 minutes,4 Minuten
+79,6 minutes,6 Minuten
+80,7 minutes,7 Minuten
+81,8 minutes,8 Minuten
+82,9 minutes,9 Minuten
+83,11 minutes,11 Minuten
+84,12 minutes,12 Minuten
+85,13 minutes,13 Minuten
+86,14 minutes,14 Minuten
+87,Religious Resumable Timer,Religiösen Countdown fortsetzen
+88,Timer continues from the moment it was interrupted on recapture,"Sobald du wieder alle heiligen Stätten kontrollierst, läuft der Countdown an der Stelle weiter, an der er unterbrochen wurde."
+89,Wonder Timer,Dauer bis zum Weltwundersieg
+90,Time required to defend wonder,So lange musst du dein Weltwunder verteidigen.
+91,Wonder Last Stand,Letztes Gefecht am Weltwunder
+92,Destroying finished wonder will eliminate owner,"Wird ein fertiges Weltwunder zerstört, scheidet sein Besitzer aus."
+93,Wonder Scale Cost,Weltwunderkosten je Spieler
+94,Scale cost of wonder based on amount of players. This defines additional amount of all resources per player. Price starts at 3000 of each resource.,Ein Weltwunder kostet mindestens 3000 Einheiten jeder Ressource. Der gewählte Betrag kommt für jeden Spieler pro Ressource hinzu.
+95,0 per player,0 pro Spieler
+96,250 per player,250 pro Spieler
+97,375 per player,375 pro Spieler
+98,500 per player,500 pro Spieler
+99,750 per player,750 pro Spieler
+100,1000 per player,1000 pro Spieler
+101,1500 per player,1500 pro Spieler
+102,2000 per player,2000 pro Spieler
+103,Game Settings,Spieleinstellungen
+104,Tributes,Tribute
+105,Players can send resources to allies,Spieler können Verbündeten Ressourcen schicken.
+106,Diplomacy,Diplomatie
+107,Players can set their own alliances,Spieler können selbst Bündnisse schließen.
+108,Team Vision,Gemeinsame Sicht
+109,Shared vision between allies,Verbündete teilen ihr Sichtfeld.
+110,None,Keine
+111,Requires Market,Markt erforderlich
+112,Always,Immer
+113,Map Vision,Kartensicht
+114,Starting vision over the map,"Legt fest, wie viel von der Karte zu Beginn sichtbar ist."
+115,Concealed,Verborgen
+116,Explored,Erkundet
+117,Revealed,Aufgedeckt
+118,Starting Age,Startzeitalter
+119,Initial age for all players,In diesem Zeitalter beginnen alle Spieler.
+120,Dark Age,Dunkles Zeitalter
+121,Feudal Age,Feudalzeit
+122,Castle Age,Burgenzeit
+123,Imperial Age,Imperialzeit
+124,Late-Imperial Age,Späte Imperialzeit
+125,Ending Age,Letztes Zeitalter
+126,Final age for all players,Bis zu diesem Zeitalter können alle Spieler aufsteigen.
+127,Technology Age,Technologiestand
+128,Initial technologies researched for all players,Bis zu diesem Zeitalter sind zu Beginn für alle Spieler die Technologien erforscht.
+129,Starting Resources,Startressourcen
+130,Starting resources for all players,Mit diesen Ressourcen beginnen alle Spieler.
+131,Normal,Normal
+132,High,Hoch
+133,Very High,Sehr hoch
+134,Maximum,Maximum
+135,Reveal FOW on Elimination,Sicht nach dem Ausscheiden
+136,Removes FOW for eliminated player,"Wer ausscheidet, sieht die gesamte Karte ohne Kriegsnebel."
+137,Match Settings,Partieeinstellungen
+138,Show Score,Punktestand anzeigen
+139,Player Scores are visible when Pinned Player Information is On,"Zeigt die Punktestände an, wenn die Spielerinformationen angeheftet sind."
+140,Score Show Placement,Platzierung anzeigen
+141,"Show current solo place in score mode ranking. Team score is evaluated only at the end of the game, if team victory is allowed. Score victory condition does not use same metric as default score.","Zeigt deinen aktuellen Einzelrang beim Punktesieg. Bei aktiviertem Teamsieg werden die Teampunkte erst am Ende berechnet. Für den Punktesieg gilt eine eigene Wertung, die vom normalen Punktestand abweicht."
+142,Score Timer,Zeitlimit für Punktesieg
+143,Time after which will score decide the game,Nach dieser Zeit entscheidet die Punktzahl über den Sieg.
+144,Min Population Capacity,Anfangslimit der Bevölkerung
+145,Changes initial population capacity without houses. Will not exceed maximum population capacity.,So viele Einwohner kannst du ohne Häuser versorgen. Das Bevölkerungslimit gilt weiterhin.
+146,Max Population Capacity,Bevölkerungslimit
+147,Changes maximum population capacity. Requires houses to reach it.,"Legt die maximale Einwohnerzahl fest. Baue Häuser, um dieses Limit zu erreichen."
+148,0,0
+149,25,25
+150,50,50
+151,75,75
+152,100,100
+153,125,125
+154,150,150
+155,175,175
+156,200,200
+157,225,225
+158,250,250
+159,275,275
+160,300,300
+161,350,350
+162,400,400
+163,450,450
+164,500,500
+165,550,550
+166,600,600
+167,650,650
+168,700,700
+169,750,750
+170,800,800
+171,850,850
+172,900,900
+173,950,950
+174,1000,1000
+175,10000,10000
+176,Starting Villagers,Dorfbewohner zu Beginn
+177,Changes initial villager count for each player,So viele Dorfbewohner hat jeder Spieler zu Beginn.
+178,1,1
+179,2,2
+180,3,3
+181,4,4
+182,5,5
+183,6,6
+184,7,7
+185,8,8
+186,9,9
+187,10,10
+188,15,15
+189,20,20
+190,30,30
+191,35,35
+192,40,40
+193,45,45
+194,Starting Keep,Burg zu Beginn
+195,Every players starts with a Keep near start,Jeder Spieler beginnt mit einer Burg nahe seiner Startposition.
+196,Legacy Settings,Klassische Einstellungen
+197,Starting King,König zu Beginn
+198,Every players starts with a King near start,Jeder Spieler beginnt mit einem König nahe seiner Startposition.
+199,Ding,Ding!
+200,Easter Egg,Versteckte Überraschung
+201,Early Market,Früher Markt
+202,Allows construction of the market in Dark Age,Märkte können schon im Dunklen Zeitalter gebaut werden.
+203,Tree Bombardment,Baumbeschuss
+204,Allows siege and ships with target ground to destroy trees,Belagerungswaffen und Schiffe können mit dem Befehl „Boden angreifen“ Bäume zerstören.
+205,Simulation Speed,Simulationsgeschwindigkeit
+206,Changes game simulation ticks. This option can not be used in multiplayer and will be disabled.,Ändert die Häufigkeit der Simulationsschritte. Im Mehrspielermodus ist diese Option deaktiviert.
+207,Game Rates,Arbeitstempo
+208,"Multiplies all of the following gathering rates, construction speed, repair rate and production speed by selected value.","Multipliziert das Tempo beim Sammeln, Bauen, Reparieren und Produzieren mit dem gewählten Faktor."
+209,1x,1x
+210,2x,2x
+211,3x,3x
+212,4x,4x
+213,5x,5x
+214,6x,6x
+215,7x,7x
+216,8x,8x
+217,9x,9x
+218,10x,10x
+219,0.95x,"0,95x"
+220,0.90x,"0,90x"
+221,0.85x,"0,85x"
+222,0.80x,"0,80x"
+223,0.75x,"0,75x"
+224,20x,20x
+225,Town Center Restrictions,Dorfzentren beschränken
+226,Disables construction of additional Town Centers,Verhindert den Bau zusätzlicher Dorfzentren.
+227,None,Keine
+228,Normal,Normal
+229,Landmarks,Wahrzeichen
+230,Protect your teammates.,Beschütze deine Teammitglieder.
+231,%1PLAYER_NAME% surrendered in solidarity with his teammate,%1PLAYER_NAME% hat aus Solidarität mit dem Team aufgegeben.
+232,%1MINUTES_REMAINING% minutes until Treaty Ends,Noch %1MINUTES_REMAINING% Minuten bis zum Ende der Friedenszeit.
+233,"Treaty is over, prepare for bloodshed.",Die Friedenszeit ist vorbei. Mach dich auf ein Blutbad gefasst!
+234,Relations,Beziehungen
+235,Friendship,Freundschaft
+236,Neutrality,Neutralität
+237,Hostility,Feindschaft
+238,Current stance,Aktuelle Haltung
+239,Become friendly to %1PLAYER_NAME%,%1PLAYER_NAME% freundlich gesinnt sein
+240,Become neutral to %1PLAYER_NAME%,%1PLAYER_NAME% gegenüber neutral bleiben
+241,Become hostile to %1PLAYER_NAME%,%1PLAYER_NAME% feindlich gesinnt sein
+242,Scattered Start,Verstreuter Start
+243,Empowered King,Gestärkter König
+244,King will have additional bonuses and abilities,Der König erhält zusätzliche Boni und Fähigkeiten.
+245,Team Balance,Teamausgleich
+246,"Should team lose a player, remaining members will share his population capacity and resources. Dynamic teams are not eligible for this.","Verliert ein Team einen Spieler, werden dessen Bevölkerungskapazität und Ressourcen je nach Einstellung auf die übrigen Mitglieder verteilt. Gilt nicht für dynamische Teams."
+247,Population,Bevölkerung
+248,Population & Resources,Bevölkerung und Ressourcen
+249,No Dock,Keine Häfen
+250,"Disables construction of docks in any age, not advised to be used on maps that separate players only by water.","Verhindert den Hafenbau in allen Zeitaltern. Auf Karten, auf denen sich Gegner nur über Wasser erreichen können, ist diese Option nicht zu empfehlen."
+251,Medium,Mittel
+252,Fight until the bitter end.,Kämpfe bis zum bitteren Ende.
+253,Prevail until the end.,Halte bis zum Schluss durch.
+254,"Monarch is subject to no earthly authority, deriving his right to rule directly from the will of God. Just don't question him!",Der König ist keiner irdischen Macht untertan. Sein Recht zu herrschen stammt unmittelbar von Gott. Stell ihn bloß nicht infrage!
+255,King,König
+256,Fortified,Befestigt
+257,Failed to protect %1PLAYER_NAME%.,Du konntest %1PLAYER_NAME% nicht beschützen.
+258,All other teams crumbled.,Alle anderen Teams sind zerfallen.
+259,Annihilate everything.,Vernichte alles.
+260,Enable AI Takeovers,KI-Übernahme zulassen
+261,"Players that quit will be replaced by AI, instead of being eliminated.","Verlässt ein Spieler die Partie, übernimmt die KI und der Spieler scheidet nicht aus."
+262,Truly a king of everyone you are.,Du bist wahrlich der König über alle!
+263,Failed to protect the king.,Du konntest den König nicht beschützen.
+264,%1PLAYER_NAME% assassinated,%1PLAYER_NAME% wurde ermordet.
+265,Enemy attacking %1PLAYER_NAME%'s king,Der König von %1PLAYER_NAME% wird angegriffen!
+266,King under attack,Dein König wird angegriffen!
+267,"""%1PLAYER_NAME% conquered""",%1PLAYER_NAME% wurde bezwungen.
+268,Your empire has been conquered.,Dein Reich wurde erobert.
+269,Conquered all enemies.,Du hast alle Gegner bezwungen.
+270,Survive and outshine everyone.,Überlebe und übertriff alle anderen.
+271,Your empire was forgotten by the history.,Dein Reich geriet in Vergessenheit.
+272,Your Empire shines brightest.,Dein Reich erstrahlt in hellstem Glanz.
+273,Still waits %1PLAYER_NAME% for Godot.,Noch immer wartet %1PLAYER_NAME% auf Godot.
+274,%1PLAYER_NAME% couldn't withstand the glory of the wonder,%1PLAYER_NAME% konnte dem Glanz des Weltwunders nicht standhalten.
+275,Building a wonder,Weltwunder im Bau
+276,Destroyed Landmark,Wahrzeichen zerstört
+277,Failed to hold the wonder.,Du konntest das Weltwunder nicht verteidigen.
+278,Player Settings,Spielereinstellungen
+279,Enforce Colors,Farben festlegen
+280,"Fixes colors for diplomacy. Causes automatic update of colors for each slot, whenever game causes conflicting change. This option disables team colors and makes them unavailable.","Weist jedem Spielerplatz für die Diplomatie eine feste Farbe zu. Ändert das Spiel eine Farbe, wird sie automatisch zurückgesetzt. Teamfarben sind dabei nicht verfügbar."
+281,Used by Enforce Colors to determine which color is used by this slot. Requires Enforce Colors to be allowed.,"Bestimmt die Farbe dieses Spielerplatzes, wenn „Farben festlegen“ aktiviert ist."
+282,Blue,Blau
+283,Red,Rot
+284,Yellow,Gelb
+285,Green,Grün
+286,Turquoise,Türkis
+287,Purple,Violett
+288,Orange,Orange
+289,Pink,Rosa
+290,Grey,Grau
+291,Enforced Slot 1 Color,Farbe für Platz 1
+292,Enforced Slot 2 Color,Farbe für Platz 2
+293,Enforced Slot 3 Color,Farbe für Platz 3
+294,Enforced Slot 4 Color,Farbe für Platz 4
+295,Enforced Slot 5 Color,Farbe für Platz 5
+296,Enforced Slot 6 Color,Farbe für Platz 6
+297,Enforced Slot 7 Color,Farbe für Platz 7
+298,Enforced Slot 8 Color,Farbe für Platz 8
+299,Unit Rates,Einheitentempo
+300,Multiplies unit movement maximum speed by selected value.,Multipliziert die maximale Bewegungsgeschwindigkeit der Einheiten mit dem gewählten Faktor.
+301,1.05x,"1,05x"
+302,1.10x,"1,10x"
+303,1.15x,"1,15x"
+304,1.20x,"1,20x"
+305,1.25x,"1,25x"
+306,1 minute until Treaty Ends,Noch 1 Minute bis zum Ende der Friedenszeit.
+307,Prepare for the war.,Bereite dich auf den Krieg vor.
+308,This was not supposed to happen.,Das hätte nicht passieren dürfen.
+309,Pen is truly strongest weapon in history.,Die Feder ist wahrlich die mächtigste Waffe der Geschichte.
+310,%1MINUTES_REMAINING% minutes until Game Ends,Noch %1MINUTES_REMAINING% Minuten bis zum Spielende.
+311,1 minute until Game Ends,Noch 1 Minute bis zum Spielende.
+312,Survive and outshine everyone. Rank %1RANK_POSITION%.,Überlebe und übertriff alle anderen. Dein Rang ist %1RANK_POSITION%.
+313,%1PLAYER_NAME% bowed down before new god,%1PLAYER_NAME% hat sich vor einem neuen Gott verneigt.
+314,1.50x,"1,50x"
+315,1.75x,"1,75x"
+316,Toggle Objectives,Ziele ein- oder ausblenden
+317,Switches between showing objectives or temporarily hiding them.,Blendet die Ziele vorübergehend aus oder zeigt sie wieder an.
+318,Advanced Game Settings,Erweiterte Spieleinstellungen
+319,Feedback,Rückmeldung
+320,Match Settings,Partieeinstellungen
+321,Mod version:,Mod-Version:
+322,Nomad AGS,Nomade (AGS)
+323,"Nomad is based on well known other nomad mod. This is based on Advanced Game Settings and due to that it provides diplomacy and few options that stays true to nomad nature.\n\nHelp, feedback, bug reports and contribution to mode can be done at:\nhttps://github.com/joshuasachtleben/AOE4-AdvancedGameSettings","Diese Variante der bekannten Nomaden-Mod basiert auf Advanced Game Settings. Sie bietet Diplomatie und ausgewählte Optionen, die zum Nomadenspiel passen.\n\nHilfe, Feedback, Fehlermeldungen und Mitarbeit unter\nhttps://github.com/joshuasachtleben/AOE4-AdvancedGameSettings"
+324,Wonder Construction,Weltwunderbau
+325,Enables Wonder construction without Wonder win condition or Conquest win condition with Conquest Wonder selected.,"Erlaubt den Bau von Weltwundern auch dann, wenn sie weder für den Weltwundersieg noch als Eroberungsziel benötigt werden."
+326,Double Workers,Doppelte Arbeitskräfte
+327,"Halves the cost and production speed of all economic units: villager, trader, fishing boat for all players.","Halbiert für alle Spieler die Kosten und die Produktionszeit von Dorfbewohnern, Händlern und Fischerbooten."
+328,Handicap Settings,Handicap-Einstellungen
+329,Handicap Type,Handicap-Art
+330,"If not disabled, provides to each player slot level of bonus specified for that slot. Bonus type is either Economic, Military or Both.","Jeder Spieler erhält den für seinen Platz festgelegten Bonus. Er gilt für die Wirtschaft, das Militär oder beides. Bei deaktivierter Option gibt es keinen Bonus."
+331,Both,Beides
+332,Military,Militär
+333,Economic,Wirtschaft
+334,Slot 1 Handicap,Handicap für Platz 1
+335,Determines value of bonus provided by handicap to player on this slot in lobby.,Legt die Höhe des Bonus für diesen Spielerplatz in der Lobby fest.
+336,10%,10%
+337,20%,20%
+338,30%,30%
+339,40%,40%
+340,50%,50%
+341,60%,60%
+342,70%,70%
+343,80%,80%
+344,90%,90%
+345,100%,100%
+346,150%,150%
+347,200%,200%
+348,250%,250%
+349,300%,300%
+350,Slot 2 Handicap,Handicap für Platz 2
+351,Slot 3 Handicap,Handicap für Platz 3
+352,Slot 4 Handicap,Handicap für Platz 4
+353,Slot 5 Handicap,Handicap für Platz 5
+354,Slot 6 Handicap,Handicap für Platz 6
+355,Slot 7 Handicap,Handicap für Platz 7
+356,Slot 8 Handicap,Handicap für Platz 8
+357,Treasures,Schätze
+358,Few treasures will appear randomly around the map.,Einige Schätze werden zufällig auf der Karte verteilt.
+359,Low,Niedrig
+360,"Conquer majority of city-states to ensure victory. Each players starts with few monks and has to find and takeover city.\nCivilization choice has no effect. Population is limited to 150. Team that controls 75% of cities will win the game.\n\nHelp, feedback, bug reports and contribution to mode can be done at:\nhttps://github.com/joshuasachtleben/AOE4-AdvancedGameSettings","Erobere die Mehrheit der Stadtstaaten. Du beginnst mit einigen Mönchen und musst eine Stadt finden und übernehmen.\nDie Wahl des Volkes hat keine Auswirkung. Das Bevölkerungslimit beträgt 150. Wer mit seinem Team 75 % der Städte kontrolliert, gewinnt.\n\nHilfe, Feedback, Fehlermeldungen und Mitarbeit unter\nhttps://github.com/joshuasachtleben/AOE4-AdvancedGameSettings"
+361,City-State Wars,Krieg der Stadtstaaten
+362,Control majority of cities,Kontrolliere die Mehrheit der Städte.
+363,City %1NAMEORNUMBER% ,"Stadt %1NAMEORNUMBER% "
+364,%1PLAYER_NAME% was assimilated,%1PLAYER_NAME% wurde eingegliedert.
+365,You are approaching Culture Victory,Du stehst kurz vor dem Kultursieg.
+366,Your team is approaching Culture Victory,Dein Team steht kurz vor dem Kultursieg.
+367,Enemy is approaching Culture Victory,Der Gegner steht kurz vor dem Kultursieg.
+368,Capturing City-State,Du eroberst einen Stadtstaat.
+369,Ally capturing City-State,Ein Verbündeter erobert einen Stadtstaat.
+370,Enemy capturing City-State,Ein Gegner erobert einen Stadtstaat.
+371,City-State captured,Stadtstaat erobert
+372,Ally captured City-State,Ein Verbündeter hat einen Stadtstaat erobert.
+373,Enemy captured City-State,Ein Gegner hat einen Stadtstaat erobert.
+374,Contesting City-State,Du kämpfst um einen Stadtstaat.
+375,Ally contesting City-State,Ein Verbündeter kämpft um einen Stadtstaat.
+376,Enemy contesting City-State,Ein Gegner kämpft um einen Stadtstaat.
+377,Liberated City-State,Stadtstaat befreit
+378,Ally liberated City-State,Ein Verbündeter hat einen Stadtstaat befreit.
+379,City-State lost,Stadtstaat verloren
+380,Liberating City-State,Du befreist einen Stadtstaat.
+381,Ally liberating City-State,Ein Verbündeter befreit einen Stadtstaat.
+382,Enemy liberating City-State,Ein Gegner befreit einen Stadtstaat.
+383,Team Conquest,Teameroberung
+384,"Players are conquered only if all their teammates conquerable buildings are destroyed. Does not work with diplomacy teams, due to how relations work.","Spieler gelten erst als besiegt, wenn alle Zielgebäude ihres gesamten Teams zerstört sind. Gilt nicht für Teams, die durch Diplomatie entstehen."
+385,Spawn Scout (Scattered),Späher bei verstreutem Start
+386,"Spawns scout in addition to villagers, when Scattered Settlement start is selected.",Bei der Siedlungsform „Verstreut“ erhältst du zusätzlich zu deinen Dorfbewohnern einen Späher.
+387,Religious Single Central Site,Eine zentrale heilige Stätte
+388,Replaces all sacred sites generated by map generator with single site that is placed as close to center of the map as possible.,Ersetzt alle heiligen Stätten der Karte durch eine einzige Stätte möglichst nahe der Kartenmitte.
+389,Add House Capacity,Mehr Platz in Häusern
+390,Additional population capacity for houses.,So viele zusätzliche Einwohner kann jedes Haus aufnehmen.
+391,Tournament Balance,Turnierregeln
+392,For full list of changes visit the official GitHub repository.,Die vollständige Liste der Änderungen findest du im offiziellen GitHub-Repository.
+393,Nomad Tournament AGS,Nomadenturnier (AGS)
+394,Preconfigured version of Nomad for The Nomadic Clash organized by MrMerlin.,Voreingestellte Nomadenvariante für das von MrMerlin organisierte Turnier „The Nomadic Clash“.
+395,King of the Hill AGS,König des Hügels (AGS)
+396,"Provides quick way to play King of the Hill on any map.\n\nHelp, feedback, bug reports and contribution to mode can be done at:\nhttps://github.com/joshuasachtleben/AOE4-AdvancedGameSettings","Spiele „König des Hügels“ ohne weitere Einstellungen auf jeder Karte.\n\nHilfe, Feedback, Fehlermeldungen und Mitarbeit unter\nhttps://github.com/joshuasachtleben/AOE4-AdvancedGameSettings"
